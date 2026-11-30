@@ -48,8 +48,9 @@ Where the patches are:
   (8ec3c4f2, 2026-11-12) plus these two.
 - gio-x: [gesellix/gio-x](https://github.com/gesellix/gio-x), sent as
   [gio-patches 72104](https://lists.sr.ht/~eliasnaur/gio-patches/patches/72104).
-  The two Android patches are upstream (`ad1ee9c`, `77d3e1d`); `explorer.SaveFilePath`
-  stays in the fork, on branch `explorer-save-path-v2` (v2 sent 2026-11-22).
+  All three are upstream: the two Android patches (`ad1ee9c`, `77d3e1d`) and
+  `explorer.SaveFilePath` (v2, `ed3a082`, 2026-11-30). Every build uses
+  upstream main until a release has them.
 - gogio: [gesellix/gio-cmd](https://github.com/gesellix/gio-cmd), sent as
   [gio-patches 72106](https://lists.sr.ht/~eliasnaur/gio-patches/patches/72106)
   (`-plist`, `-privacymanifest`, `-manifest`; turned down for complete

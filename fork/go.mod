@@ -4,7 +4,7 @@ go 1.27.4
 
 require (
 	gioui.org v0.10.4-0.20261112060532-8ec3c4f28118
-	gioui.org/x v0.10.3
+	gioui.org/x v0.10.4-0.20261130155147-ed3a0828b563
 	github.com/gesellix/gio-playground v0.0.0
 )
 
@@ -41,10 +41,6 @@ replace github.com/gesellix/gio-playground => ../
 // (gio-patches 72360), plus DecorationColors (dropped from the series) and
 // Editor.Wipe, the fork's branch pwdmgr-8ec3c4f2 (github.com/gesellix/gio-forked).
 replace gioui.org => github.com/gesellix/gio-forked v0.10.4-0.20261113213340-762fa440d1d7
-
-// gioui.org/x upstream main, which has our two Android patches, plus
-// explorer.SaveFilePath v2, the rest of what was sent upstream (gio-patches 72104).
-replace gioui.org/x => github.com/gesellix/gio-x v0.0.0-20261103125658-4dcf8a2f547d
 
 tool (
 	gioui.org/cmd/gogio

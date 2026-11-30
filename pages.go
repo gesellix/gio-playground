@@ -281,7 +281,7 @@ type filesPage struct {
 
 func (*filesPage) title() string { return "Files: export and save" }
 func (*filesPage) about() string {
-	return "gio-x: explorer fixes on Android and SaveFilePath (gio-patches 72104)"
+	return "gio-x: explorer fixes on Android and SaveFilePath (gio-patches 72104, upstream)"
 }
 
 func (p *filesPage) layout(u *ui, gtx layout.Context) []layout.Widget {

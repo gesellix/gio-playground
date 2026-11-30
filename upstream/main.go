@@ -7,6 +7,7 @@ import (
 	"gioui.org/app"
 	"gioui.org/io/clipboard"
 	"gioui.org/io/event"
+	"gioui.org/x/explorer"
 
 	playground "github.com/gesellix/gio-playground"
 )
@@ -23,6 +24,9 @@ func main() {
 				return false, true
 			}
 			return false, false
+		},
+		SaveFilePath: func(x *explorer.Explorer, name string) (string, error) {
+			return x.SaveFilePath(name)
 		},
 	})
 }
