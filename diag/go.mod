@@ -1,9 +1,9 @@
 module github.com/gesellix/gio-playground/diag
 
-go 1.27.4
+go 1.27.5
 
 require (
-	gioui.org v0.10.4-0.20261112060532-8ec3c4f28118
+	gioui.org v0.10.4-0.20261130100621-140e82ce989e
 	gioui.org/x v0.10.4-0.20261130155147-ed3a0828b563
 	github.com/gesellix/gio-playground v0.0.0
 )
@@ -23,26 +23,26 @@ require (
 	github.com/tc-hib/winres v0.3.1 // indirect
 	github.com/urfave/cli/v2 v2.27.7 // indirect
 	github.com/xrash/smetrics v0.0.0-20261013231157-39c47d93efba // indirect
-	golang.org/x/exp/shiny v0.0.0-20261121134650-e1094eeca1b5 // indirect
-	golang.org/x/image v0.48.0 // indirect
+	golang.org/x/exp/shiny v0.0.0-20261210151726-b1bff2ab1152 // indirect
+	golang.org/x/image v0.49.0 // indirect
 	golang.org/x/mod v0.43.0 // indirect
-	golang.org/x/net v0.63.0 // indirect
+	golang.org/x/net v0.65.0 // indirect
 	golang.org/x/sync v0.25.0 // indirect
-	golang.org/x/sys v0.50.0 // indirect
-	golang.org/x/text v0.44.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
+	golang.org/x/text v0.45.0 // indirect
 	golang.org/x/tools v0.53.0 // indirect
 )
 
 replace github.com/gesellix/gio-playground => ../
 
-// gioui.org: upstream main 8ec3c4f2 (2026-11-12), which has iOS 13, the UIScene
+// gioui.org: upstream main 140e82ce (2026-11-30), which has iOS 13, the UIScene
 // life cycle, clipboard Sensitive, the macOS/iOS wakeup on the main queue and
 // app.BackgroundEvent and ForegroundEvent and the X11 clipboard refusal
 // (gio-patches 72360), plus DecorationColors (dropped from the series) and
-// Editor.Wipe, the fork's branch pwdmgr-8ec3c4f2 (github.com/gesellix/gio-forked), with the
-// branch diag-background-state-8ec3c4f2 on top of it: test only, never sent
+// Editor.Wipe, the fork's branch pwdmgr-140e82ce (github.com/gesellix/gio-forked), with the
+// branch diag-background-state-140e82ce on top of it: test only, never sent
 // upstream.
-replace gioui.org => github.com/gesellix/gio-forked v0.10.4-0.20261113213340-5996d782c5b0
+replace gioui.org => github.com/gesellix/gio-forked v0.10.4-0.20261211202432-bc55c4c459cb
 
 // gioui.org/cmd (gogio) upstream c57ee40 plus the -platformdir prototype,
 // the fork's branch platform-dir-v4 (github.com/gesellix/gio-cmd).

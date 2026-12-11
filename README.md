@@ -44,8 +44,8 @@ Where the patches are:
   refusal ([gio-patches 72360](https://lists.sr.ht/~eliasnaur/gio-patches/patches/72360))
   is upstream too (327752e9, 2026-11-09). DecorationColors, which Elias
   turned down in favour of no decorations of Gio's own, and Editor.Wipe
-  stay in the fork. The fork's branch pwdmgr-8ec3c4f2 is upstream main
-  (8ec3c4f2, 2026-11-12) plus these two.
+  stay in the fork. The fork's branch pwdmgr-140e82ce is upstream main
+  (140e82ce, 2026-11-30) plus these two.
 - gio-x: [gesellix/gio-x](https://github.com/gesellix/gio-x), sent as
   [gio-patches 72104](https://lists.sr.ht/~eliasnaur/gio-patches/patches/72104).
   All three are upstream: the two Android patches (`ad1ee9c`, `77d3e1d`) and
@@ -140,7 +140,7 @@ are pinned releases, checked by sha256.
 
 ## Setup
 
-- Go 1.27.4 or later (the go line of the go.mod files).
+- Go 1.27.5 or later (the go line of the go.mod files).
 - Android: the Android SDK with the NDK (`ANDROID_HOME`) and `adb`.
 - iOS: a Mac with Xcode and an Apple account (see [iOS setup](#ios-setup)).
 
