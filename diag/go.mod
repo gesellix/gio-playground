@@ -3,7 +3,7 @@ module github.com/gesellix/gio-playground/diag
 go 1.27.5
 
 require (
-	gioui.org v0.10.4-0.20261130100621-140e82ce989e
+	gioui.org v0.10.4-0.20261216103207-e415f0533582
 	gioui.org/x v0.10.4-0.20261130155147-ed3a0828b563
 	github.com/gesellix/gio-playground v0.0.0
 )
@@ -35,14 +35,14 @@ require (
 
 replace github.com/gesellix/gio-playground => ../
 
-// gioui.org: upstream main 140e82ce (2026-11-30), which has iOS 13, the UIScene
+// gioui.org: upstream main e415f053 (2026-12-16), which has iOS 13, the UIScene
 // life cycle, clipboard Sensitive, the macOS/iOS wakeup on the main queue and
 // app.BackgroundEvent and ForegroundEvent and the X11 clipboard refusal
 // (gio-patches 72360), plus DecorationColors (dropped from the series) and
-// Editor.Wipe, the fork's branch pwdmgr-140e82ce (github.com/gesellix/gio-forked), with the
-// branch diag-background-state-140e82ce on top of it: test only, never sent
+// Editor.Wipe, the fork's branch pwdmgr-e415f053 (github.com/gesellix/gio-forked), with the
+// branch diag-background-state-e415f053 on top of it: test only, never sent
 // upstream.
-replace gioui.org => github.com/gesellix/gio-forked v0.10.4-0.20261211202432-bc55c4c459cb
+replace gioui.org => github.com/gesellix/gio-forked v0.10.4-0.20261226145521-74145fccbd8d
 
 // gioui.org/cmd (gogio) upstream c57ee40 plus the -platformdir prototype,
 // the fork's branch platform-dir-v4 (github.com/gesellix/gio-cmd).

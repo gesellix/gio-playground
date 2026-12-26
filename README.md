@@ -44,8 +44,8 @@ Where the patches are:
   refusal ([gio-patches 72360](https://lists.sr.ht/~eliasnaur/gio-patches/patches/72360))
   is upstream too (327752e9, 2026-11-09). DecorationColors, which Elias
   turned down in favour of no decorations of Gio's own, and Editor.Wipe
-  stay in the fork. The fork's branch pwdmgr-140e82ce is upstream main
-  (140e82ce, 2026-11-30) plus these two.
+  stay in the fork. The fork's branch pwdmgr-e415f053 is upstream main
+  (e415f053, 2026-12-16) plus these two.
 - gio-x: [gesellix/gio-x](https://github.com/gesellix/gio-x), sent as
   [gio-patches 72104](https://lists.sr.ht/~eliasnaur/gio-patches/patches/72104).
   All three are upstream: the two Android patches (`ad1ee9c`, `77d3e1d`) and

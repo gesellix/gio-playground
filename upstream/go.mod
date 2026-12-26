@@ -5,7 +5,7 @@ go 1.27.5
 // Upstream Gio, gio-x and gogio, without the patches upstream does not
 // have yet.
 require (
-	gioui.org v0.10.4-0.20261130100621-140e82ce989e
+	gioui.org v0.10.4-0.20261216103207-e415f0533582
 	gioui.org/x v0.10.4-0.20261130155147-ed3a0828b563
 	github.com/gesellix/gio-playground v0.0.0
 )
