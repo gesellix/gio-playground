@@ -78,6 +78,7 @@ func newUI(w *app.Window, f Features) *ui {
 		new(scenePage),
 		new(titleBarPage),
 		new(wipePage),
+		new(keyboardPage),
 		new(filesPage),
 		new(logPage),
 	} {

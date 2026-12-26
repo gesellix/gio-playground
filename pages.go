@@ -11,6 +11,7 @@ import (
 	"time"
 
 	"gioui.org/layout"
+	"gioui.org/unit"
 	"gioui.org/widget"
 	"gioui.org/widget/material"
 	"gioui.org/x/explorer"
@@ -272,6 +273,34 @@ func (p *wipePage) layout(u *ui, gtx layout.Context) []layout.Widget {
 		material.Editor(u.th, &p.editor, "secret").Layout,
 		u.button(&p.wipe, "Wipe"),
 		u.button(&p.setText, "SetText(\"\")"),
+	}
+}
+
+type keyboardPage struct {
+	fields [12]widget.Editor
+}
+
+func (*keyboardPage) title() string { return "On-screen keyboard: focus in view" }
+func (*keyboardPage) about() string {
+	return "Gio: scroll to the focus after the layout in a smaller viewport (not sent yet)"
+}
+
+func (p *keyboardPage) layout(u *ui, gtx layout.Context) []layout.Widget {
+	// One tall row, like a form: the list always lays out all of the fields.
+	form := func(gtx layout.Context) layout.Dimensions {
+		var rows []layout.FlexChild
+		for i := range p.fields {
+			p.fields[i].SingleLine = true
+			rows = append(rows, layout.Rigid(func(gtx layout.Context) layout.Dimensions {
+				return layout.UniformInset(unit.Dp(12)).Layout(gtx,
+					material.Editor(u.th, &p.fields[i], fmt.Sprintf("Field %d", i+1)).Layout)
+			}))
+		}
+		return layout.Flex{Axis: layout.Vertical}.Layout(gtx, rows...)
+	}
+	return []layout.Widget{
+		u.text("Close the keyboard, scroll to the end and tap one of the last fields: it stays visible above the keyboard. On a desktop, focus the field and make the window lower."),
+		form,
 	}
 }
 
